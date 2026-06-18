@@ -1,0 +1,26 @@
+@baseUrl=http://localhost:3000
+
+### User Registration
+POST {{baseUrl}}/api/auth/register
+Content-Type: application/json
+
+{
+  "email": "omotayo001@ats.com",
+  "password": "123456",
+  "role": "CANDIDATE"
+}
+
+
+### User Login
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "test@ats.com",
+  "password": "123456"
+}
+
+
+### test
+GET {{baseUrl}}/health
+Content-Type: application/json
